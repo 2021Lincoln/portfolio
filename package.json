@@ -1,0 +1,33 @@
+{
+  "name": "portfolio-web",
+  "version": "1.0.0",
+  "description": "Portfólio profissional de Lincoln Oliveira - Desenvolvedor Backend",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "backend",
+    "python",
+    "nodejs",
+    "aws",
+    "gcp"
+  ],
+  "author": "Lincoln Oliveira",
+  "email": "Isoliveira.pro@gmail.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2021Lincoln/portfolio-web.git"
+  },
+  "social": {
+    "github": "https://github.com/2021Lincoln",
+    "linkedin": "https://linkedin.com/in/lincoln-oliveira-pro",
+    "email": "Isoliveira.pro@gmail.com",
+    "phone": "+55 (21) 96015-4311"
+  },
+  "devDependencies": {}
+}
